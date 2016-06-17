@@ -1,8 +1,7 @@
 # Evaluation Fonctionnelle
 ## Done
-* Nombres de niveaux présents et fonctionnels
-
 ## To do
+* Nombres de niveaux présents et fonctionnels
 * Nombre de démons aux comportements différents présents et fonctionnels
 * La porte ne s'ouvre que lorsque la boule de cristal est ramassée par Lorann
 * Les démons chassent Lorann
